@@ -89,7 +89,7 @@ go · apache kafka · kraft · docker compose
 <summary>Вывод verify после восстановления группы</summary>
 
 ```text
-apartapatia 2026-12-01T21:31:18+03:00
+apartapatia 21:31:18+03:00
 user=3ed5f7a1-9d9e-4a7c-9a0e-0ab8b9208e8c-0 gaps=[] out_of_order=0
 user=3ed5f7a1-9d9e-4a7c-9a0e-0ab8b9208e8c-1 gaps=[] out_of_order=0
 user=3ed5f7a1-9d9e-4a7c-9a0e-0ab8b9208e8c-2 gaps=[] out_of_order=0
@@ -160,7 +160,7 @@ users=30 duplicates=0 out_of_order=0
 <summary>Полный вывод verify после восстановления брокеров</summary>
 
 ```text
-apartapatia 2026-12-01T21:19:55+03:00
+apartapatia 21:19:55+03:00
 user=0b64e0ca-77e9-494a-9039-d9381f7af67a-0 gaps=[] out_of_order=0
 user=0b64e0ca-77e9-494a-9039-d9381f7af67a-1 gaps=[] out_of_order=0
 user=0b64e0ca-77e9-494a-9039-d9381f7af67a-2 gaps=[] out_of_order=0
@@ -253,10 +253,10 @@ users=60 duplicates=0 out_of_order=0
 </p>
 
 <details>
-<summary>Вывод verify для user_id, 1 декабря 2026 года</summary>
+<summary>Вывод verify для user_id</summary>
 
 ```text
-apartapatia 2026-12-01T21:22:43+03:00
+apartapatia 21:22:43+03:00
 user=2526511e-839e-4a92-b1a5-d6d375820157-0 gaps=[] out_of_order=0
 user=2526511e-839e-4a92-b1a5-d6d375820157-1 gaps=[] out_of_order=0
 user=2526511e-839e-4a92-b1a5-d6d375820157-2 gaps=[] out_of_order=0
@@ -293,10 +293,10 @@ users=30 duplicates=0 out_of_order=0
 </details>
 
 <details>
-<summary>Вывод verify для none, 1 декабря 2026 года</summary>
+<summary>Вывод verify для none</summary>
 
 ```text
-apartapatia 2026-12-01T21:26:11+03:00
+apartapatia 21:26:11+03:00
 user=11bf6f48-b40b-493e-b19d-0f3c2f6bc4b1-0 gaps=[] out_of_order=0
 user=11bf6f48-b40b-493e-b19d-0f3c2f6bc4b1-1 gaps=[] out_of_order=0
 user=11bf6f48-b40b-493e-b19d-0f3c2f6bc4b1-2 gaps=[] out_of_order=0
